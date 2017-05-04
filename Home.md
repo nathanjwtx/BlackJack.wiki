@@ -10,3 +10,4 @@ Future plans:
 * Add multiple decks
 * Add Linux compatibility for game save
 * Add high score list to database
+* Figure out a way to split a hand if, for example, a pair of Jacks is dealt
